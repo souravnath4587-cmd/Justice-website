@@ -1,0 +1,95 @@
+/* *{
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box;
+} */
+body{
+    font-family: 'Poppins', sans-serif;
+}
+:root{
+    --primary-color: #B68C5A;
+    --secondary-color: #ffffff;
+    --font-color: #707070;
+    --dark02: #414040;
+    --dark01: #FFFFFF;
+    --dark04: #a0a0a0;
+    --dark05: #cfcfcf;
+    --dark06: #e7e7e7;
+    --dark07: #f3f3f3;
+
+
+
+}
+.legal_section > p{
+    color: var(--font-color);
+    font-size: 1rem;
+}
+
+
+.header{
+    /* width: 85%;
+    max-width: 1100px;
+    margin : 0 auto; */
+    padding: 20px ;
+}   
+.button{
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+li,a{
+    color: var(--font-color);
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 200;
+}
+
+.banner{
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/banner.png') ;
+    background-repeat: no-repeat ;
+    background-size: cover;
+    height: 100vh;
+    background-position: center ;
+    
+}
+.input_search{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 300px;
+}
+
+.legal_section_content{
+    padding-top: 30px;
+}
+
+.card * {
+    padding: 10px;  
+}
+.card .button_icon{
+    margin-bottom: 20px;
+}
+
+.card:hover{
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: var(--dark07);
+    border: 0 solid var(--dark05);
+    transition: all 1s ease-in-out;
+}
+
+.client_banner_content{
+    background-image: url("../images/Rectangle\ 5.png"), url("../images/banner.png");
+    background-position: center, center;
+    background-repeat: no-repeat, no-repeat;
+    background-size: cover, cover  ;
+    
+}
+
+/* .client_content > h3,p{
+    color: var(--dark07);
+    
+} */
